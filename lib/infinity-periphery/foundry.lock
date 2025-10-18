@@ -1,0 +1,11 @@
+{
+  "lib/infinity-core": {
+    "rev": "397723e1a3b2ee8f03534a136d37bd4602f928a6"
+  },
+  "lib/pancake-create3-factory": {
+    "rev": "bc3cfaff192dd4fb55410f895f0e11c0c17af65f"
+  },
+  "lib/permit2": {
+    "rev": "cc8b7c0715a5916ee1a1c6c3640d98e06326ead6"
+  }
+}

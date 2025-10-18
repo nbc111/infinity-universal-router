@@ -1,0 +1,9 @@
+{
+  "test_infiBinSwap_ExactInSingle": "109133",
+  "test_infiBinSwap_ExactIn_MultiHop": "141471",
+  "test_infiBinSwap_ExactIn_SingleHop": "110651",
+  "test_infiBinSwap_ExactOutSingle": "108635",
+  "test_infiBinSwap_ExactOut_MultiHop": "140459",
+  "test_infiBinSwap_ExactOut_SingleHop": "110163",
+  "test_infiBinSwap_InitializeBinPool": "124790"
+}

@@ -1,0 +1,9 @@
+{
+  "test_infiClSwap_ExactInSingle": "142174",
+  "test_infiClSwap_ExactIn_MultiHop": "207564",
+  "test_infiClSwap_ExactIn_SingleHop": "143685",
+  "test_infiClSwap_ExactOutSingle": "141638",
+  "test_infiClSwap_ExactOut_MultiHop": "206480",
+  "test_infiClSwap_ExactOut_SingleHop": "143161",
+  "test_infiClSwap_infiInitializeClPool": "125560"
+}

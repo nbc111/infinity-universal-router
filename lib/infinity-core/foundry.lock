@@ -1,0 +1,14 @@
+{
+  "lib/forge-std": {
+    "rev": "726a6ee5fc8427a0013d6f624e486c9130c0e336"
+  },
+  "lib/openzeppelin-contracts": {
+    "rev": "659f3063f82422cef820de746444e6f6cba6ca7c"
+  },
+  "lib/pancake-create3-factory": {
+    "rev": "959233c3742131de85443e7272999e2ab288852d"
+  },
+  "lib/solmate": {
+    "rev": "fadb2e2778adbf01c80275bfb99e5c14969d964b"
+  }
+}
